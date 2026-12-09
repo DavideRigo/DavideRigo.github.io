@@ -11,7 +11,7 @@ hide_title: true
 
 <div class="publications">
 
- <h2 class="pubyear">peer reviewed articles</h2>
+<h2 class="pubyear">selected publications</h2>
 {% bibliography -f papers %} 
 
 <h2 class="pubyear">working papers</h2>
@@ -19,5 +19,8 @@ hide_title: true
 
 <h2 class="pubyear">selected work in progress</h2>
 {% bibliography -f inprogress %}
+
+<h2 class="pubyear">other publications</h2>
+{% bibliography -f additionalpapers %}
 
 </div>
